@@ -1,0 +1,44 @@
+{
+  "users": [
+    {
+      "id": "ea2627bb-ab65-4d87-a188-8142addf8823",
+      "name": "Bharath",
+      "email": "bharath@gmail.com",
+      "salt": "64241cf30275375e994581673c4fa99c",
+      "pass": "966c245328777b6e23ee302c0c2a427302c90897018d3480dfa2731b1bd25751ac0036693cb765cb0d00004c9d1c84d5829e4441bc58443d12a1efb7ebb5a6a8"
+    }
+  ],
+  "posts": [
+    {
+      "id": "6c20bc12-8c39-438d-9f82-1983a7c34519",
+      "userId": "ea2627bb-ab65-4d87-a188-8142addf8823",
+      "content": "Succesfully completed !! ,gfg problem of the day",
+      "media": [
+        {
+          "url": "/uploads/ba01363d-721a-49b9-b457-a7d1e8923b8e.png",
+          "name": "Screenshot 2026-12-28 235011.png",
+          "mime": "image/png",
+          "size": 196427
+        }
+      ],
+      "createdAt": "2026-12-29T04:30:11.154Z",
+      "likes": [
+        "ea2627bb-ab65-4d87-a188-8142addf8823"
+      ],
+      "comments": [
+        {
+          "id": "e46b6a8f-5810-4559-a2da-839a8343aabb",
+          "user": {
+            "id": "ea2627bb-ab65-4d87-a188-8142addf8823",
+            "name": "Bharath",
+            "email": "bharath@gmail.com"
+          },
+          "content": "super! brov"
+        }
+      ]
+    }
+  ],
+  "sessions": {
+    "a0c35d05-0963-4443-8882-b853db6bcb9d": "ea2627bb-ab65-4d87-a188-8142addf8823"
+  }
+}
